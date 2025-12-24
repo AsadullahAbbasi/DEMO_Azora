@@ -26,14 +26,14 @@ export default function Navbar() {
       <nav className="bg-[#2d2d32] text-white sticky top-0 z-50 border-b border-white/10">
         <div className="max-w-[1400px] mx-auto px-5">
           <div className="flex items-center justify-between h-16">
-            {/* Logo */}
+
             <div className="flex-shrink-0">
               <SetappLogo />
             </div>
 
-            {/* Desktop Navigation */}
+
             <div className="hidden lg:flex items-center flex-1 mx-8">
-              {/* Search Bar */}
+
               <div className="flex-1 max-w-md">
                 <div className="relative">
                   <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
@@ -46,7 +46,7 @@ export default function Navbar() {
               </div>
             </div>
 
-            {/* Desktop Menu Items */}
+
             <div className="hidden lg:flex items-center gap-6">
               <a href="#" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
                 <ShoppingBag className="w-4 h-4" />
@@ -69,7 +69,7 @@ export default function Navbar() {
               </button>
             </div>
 
-            {/* Mobile Hamburger */}
+
             <button
               className="lg:hidden p-2"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -79,7 +79,7 @@ export default function Navbar() {
             </button>
           </div>
 
-          {/* Mobile Search */}
+
           <div className="lg:hidden pb-4">
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
@@ -92,7 +92,7 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
+
         {isMenuOpen && (
           <div className="lg:hidden border-t border-white/10 bg-[#2d2d32]">
             <div className="px-5 py-4 space-y-4">

@@ -16,7 +16,7 @@ interface AppCardProps {
 function AppCard({ icon, title, description, screenshot, bgColor }: AppCardProps) {
   return (
     <div className={`${bgColor} rounded-2xl overflow-hidden flex flex-col`}>
-      <div className="p-12 md:p-16">
+      <div className="p-12 ">
         <img src={icon} alt="" className="w-20 h-20 mb-6" />
         <h3 className="mb-3">{title}</h3>
         <p className="text-lg opacity-90">{description}</p>
@@ -55,19 +55,19 @@ export default function AppShowcase() {
 
   return (
     <section className="bg-[#26262b] text-white py-20 border-t border-[#e5e5e5]/20">
-      <div className="max-w-[1200px] mx-auto px-5">
-        {/* Large featured app */}
+      <div className="max-w-[1000px] mx-auto px-5">
+
         <div className="mb-5">
           <AppCard {...apps[0]} />
         </div>
 
-        {/* Two column grid */}
+
         <div className="grid md:grid-cols-2 gap-5">
           <AppCard {...apps[1]} />
           <AppCard {...apps[2]} />
         </div>
 
-        {/* View all button */}
+
         <div className="flex justify-center mt-16">
           <button className="flex items-center gap-3 text-white hover:opacity-80 transition-opacity">
             <svg className="w-7 h-5" fill="none" viewBox="0 0 27 21">

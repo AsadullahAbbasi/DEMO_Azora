@@ -1,5 +1,3 @@
-// src/components/FeaturesSection.tsx
-
 import React from "react";
 
 const FeaturesSection: React.FC = () => {

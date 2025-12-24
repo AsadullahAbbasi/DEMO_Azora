@@ -68,7 +68,6 @@ export default function TestimonialsSection() {
           ))}
         </div>
 
-        {/* Pagination dots */}
         <div className="flex justify-center gap-2 mt-12">
           {[...Array(5)].map((_, i) => (
             <button

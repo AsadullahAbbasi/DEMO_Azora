@@ -1,7 +1,7 @@
 import React from 'react';
 import appleImg from '../assets/apple.png';
 
-// Import badge images
+
 import picsImg from '../assets/pics.png';
 import teamworkImg from '../assets/teamwork.png';
 import secureImg from '../assets/secure.png';
@@ -14,13 +14,24 @@ import setappLogo from '../assets/setapp-icon-birthday-15.png';
 
 const HeroSection = () => {
   return (
-    <section className="relative bg-[#2d2d33] text-white overflow-hidden min-h-screen flex items-center py-16">
-      <div className="max-w-7xl mx-auto px-6 w-full">
+    <section className=" relative bg-[#2d2d33] text-white overflow-hidden min-h-screen flex items-center py-16">
+      <div className="max-w-7xl mx-auto w-full">
         <div className="relative">
 
-          {/* Left Floating Badges - Desktop Only */}
-          <div className="hidden xl:block absolute left-0 top-1/2 -translate-y-1/2 -translate-x-64 space-y-8">
+
+          <div className="hidden xl:block  absolute left-0 top-1/2 -translate-y-1/2 -translate-x-64 space-y-8">
             <div style={{ animationDelay: '0s' }}>
+              <div className="flex justify-end" style={{ animationDelay: '0.1s' }}>
+                <img
+                  src={wifiImg}
+                  alt="Fix WiFi"
+                  className="w-28 drop-shadow-2xl transform transition-transform hover:scale-105"
+                  style={{
+                    animation: 'float 3s ease-in-out infinite',
+                    animationDelay: '0.1s'
+                  }}
+                />
+              </div>
               <img
                 src={picsImg}
                 alt="Work with Pics"
@@ -55,19 +66,9 @@ const HeroSection = () => {
             </div>
           </div>
 
-          {/* Right Floating Badges - Desktop Only */}
+
           <div className="hidden xl:block absolute right-0 top-1/2 -translate-y-1/2 translate-x-64 space-y-8">
-            <div className="flex justify-end" style={{ animationDelay: '0.1s' }}>
-              <img
-                src={wifiImg}
-                alt="Fix WiFi"
-                className="w-64 drop-shadow-2xl transform transition-transform hover:scale-105"
-                style={{
-                  animation: 'float 3s ease-in-out infinite',
-                  animationDelay: '0.1s'
-                }}
-              />
-            </div>
+
             <div className="flex justify-end mr-12" style={{ animationDelay: '0.3s' }}>
               <img
                 src={planImg}
@@ -114,26 +115,26 @@ const HeroSection = () => {
             </div>
           </div>
 
-          {/* Center Content */}
-          <div className="relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto">
 
-            {/* Setapp Logo */}
+          <div className="relative z-10 flex flex-col items-center text-center  max-w-4xl mx-auto">
+
+
             <div className="mb-12">
               <img
                 src={setappLogo}
                 alt="Setapp Logo"
-                className="w-28 h-28 md:w-32 md:h-32 drop-shadow-2xl"
+                className="w-16 h-16 md:w-32 md:h-32 drop-shadow-2xl"
               />
             </div>
 
-            {/* Headline */}
+
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-12">
               <div className="mb-2">Dozens of apps.</div>
               <div className="mb-4">One subscription.</div>
               <div>$9.99</div>
             </h1>
 
-            {/* CTA Buttons */}
+
             <div className="flex flex-wrap gap-4 justify-center mb-12">
               <button className="bg-white text-black px-8 py-4 rounded-xl font-semibold text-base hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl transform hover:scale-105">
                 Try free for 7 days
@@ -153,7 +154,7 @@ const HeroSection = () => {
               </button>
             </div>
 
-            {/* Subtitle */}
+
             <p className="text-lg text-gray-300 max-w-xl leading-relaxed">
               Power up your workflow with Setapp, a smart way to get apps.
             </p>

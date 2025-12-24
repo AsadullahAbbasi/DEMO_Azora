@@ -3,7 +3,6 @@
 import * as React from "react";
 import { cn } from "./utils";
 
-// Format: { THEME_NAME: CSS_SELECTOR }
 const THEMES = { light: "", dark: ".dark" } as const;
 
 export type ChartConfig = {
@@ -95,7 +94,6 @@ ${colorConfig
   );
 };
 
-// Helper to extract item config based on a key
 export function getPayloadConfig(
   config: ChartConfig,
   key: string
